@@ -1,31 +1,25 @@
-# Hola, soy Leonardo Iturriaga 👋
+# Leonardo Iturriaga
 
-Estudio Ingeniería Mecatrónica en la PUCP (Lima, Perú) y construyo robots de principio a fin: diseño en CAD, impresión 3D, electrónica, ROS 2 y control con aprendizaje por refuerzo.
+Hola, soy Leonardo. Estudio Ingeniería Mecatrónica en la PUCP, en Lima, y hago robots. Me gusta hacerlos completos: dibujo las piezas en CAD, las imprimo en 3D, armo la electrónica y programo el control.
 
 [![ChaskiBot caminando](https://raw.githubusercontent.com/leonarpro68-cmd/chaskibot/main/videos/chaskibot_robot_real.gif)](https://github.com/leonarpro68-cmd/chaskibot)
 
-*ChaskiBot, mi bípedo de 12 servos, caminando con una política entrenada en simulación.*
+Este es ChaskiBot. Tiene 12 servos, mide 46 cm y aprendió a caminar en simulación.
 
-## Proyectos
+## En qué ando
 
-| Proyecto | Qué es |
-|---|---|
-| [**ChaskiBot**](https://github.com/leonarpro68-cmd/chaskibot) | Bípedo de 46 cm que camina con una política de aprendizaje por refuerzo a bordo de una Raspberry Pi 5. |
-| [**SismoBot**](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica) | Búsqueda y rescate con réplicas sísmicas, en simulación. Proyecto en equipo sobre ChaskiBot. |
-| [**Pentabot**](https://github.com/leonarpro68-cmd/Pentabot) | Robot de 5 patas que camina sin encoders, en simulación. Proyecto en equipo. |
-| [**Swarmbots**](https://github.com/leonarpro68-cmd/swarmbots) | Enjambre de robots que recoge y clasifica basura por color, en ROS 2 y Gazebo. Investigación en equipo en la PUCP. |
-| [**ArmCar**](https://leonarpro68-cmd.github.io/projects/armcar.html) | Robot móvil con brazo SO-101 que se controla por voz con un agente de IA. |
+- [ChaskiBot](https://github.com/leonarpro68-cmd/chaskibot): mi bípedo. La política de marcha corre en una Raspberry Pi 5 dentro del robot.
+- [SismoBot](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica): lo hicimos en equipo para una hackathon. ChaskiBot busca víctimas mientras el piso tiembla, por ahora solo en simulación.
+- [Pentabot](https://github.com/leonarpro68-cmd/Pentabot): un robot de 5 patas, también en equipo. Sus servos no dicen en qué posición están, así que camina sin ese dato (en simulación; falta pasarlo al robot real).
+- [Swarmbots](https://github.com/leonarpro68-cmd/swarmbots): varios robots que recogen basura y la separan por color, en ROS 2 y Gazebo. Es un proyecto de investigación de la PUCP y yo veo la parte de simulación.
+- [ArmCar](https://leonarpro68-cmd.github.io/projects/armcar.html): un carrito con un brazo SO-101 al que le hablas y te hace caso.
 
-## Herramientas abiertas
+## Cosas que puedes usar
 
-- [**carro-inventor-mcp**](https://github.com/leonarpro68-cmd/carro-inventor-mcp): maneja Autodesk Inventor desde Claude.
-- [**carro-freecad-mcp**](https://github.com/leonarpro68-cmd/carro-freecad-mcp): lo mismo para FreeCAD.
-- [**inti-skills**](https://github.com/leonarpro68-cmd/inti-skills): skills de Claude para trabajo de ingeniería.
+- [carro-inventor-mcp](https://github.com/leonarpro68-cmd/carro-inventor-mcp), para que Claude modele en Autodesk Inventor.
+- [carro-freecad-mcp](https://github.com/leonarpro68-cmd/carro-freecad-mcp), lo mismo pero en FreeCAD, que es gratis.
+- [inti-skills](https://github.com/leonarpro68-cmd/inti-skills), dos skills de Claude para guías de estudio en LaTeX y figuras de control.
 
-## Tecnologías
+Trabajo sobre todo con Python, ROS 2, MuJoCo, Gazebo, Inventor y Raspberry Pi.
 
-ROS 2 · Gazebo · MuJoCo · Python · Raspberry Pi · ESP32 · Arduino · Autodesk Inventor · Fusion 360 · Impresión 3D
-
-## Contacto
-
-[Portafolio](https://leonarpro68-cmd.github.io) · [CV](https://leonarpro68-cmd.github.io/cv/) · [leonarpro68@gmail.com](mailto:leonarpro68@gmail.com)
+Hay más fotos y videos en [mi portafolio](https://leonarpro68-cmd.github.io). Si quieres escribirme: leonarpro68@gmail.com
