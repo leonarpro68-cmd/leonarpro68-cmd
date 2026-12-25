@@ -12,7 +12,7 @@ Este es ChaskiBot. Tiene 12 servos, mide 46 cm y aprendió a caminar en simulaci
 - [SismoBot](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica): lo hicimos en equipo para una hackathon. ChaskiBot busca víctimas mientras el piso tiembla, por ahora solo en simulación.
 - [Pentabot](https://github.com/leonarpro68-cmd/Pentabot): un robot de 5 patas, también en equipo. Sus servos no dicen en qué posición están, así que camina sin ese dato (en simulación; falta pasarlo al robot real).
 - [Swarmbots](https://github.com/leonarpro68-cmd/swarmbots): varios robots que recogen basura y la separan por color, en ROS 2 y Gazebo. Es un proyecto de investigación de la PUCP y yo veo la parte de simulación.
-- [Pituca](https://leonarpro68-cmd.github.io/projects/pituca.html): un carrito con un brazo SO-101 al que le hablas y te hace caso.
+- [Pituca](https://leonarpro68-cmd.github.io/projects/pituca.html): un carrito con un brazo SO-101 que ya está terminado. Le hablas y te hace caso: se mueve y coge objetos, midiendo la profundidad con sus dos cámaras.
 
 <a href="https://leonarpro68-cmd.github.io/projects/pituca.html"><img src="https://raw.githubusercontent.com/leonarpro68-cmd/leonarpro68-cmd.github.io/main/assets/img/projects/pituca-cusco.jpg" alt="Pituca en Cusco" width="420"></a>
 
