@@ -14,6 +14,10 @@ Este es ChaskiBot. Tiene 12 servos, mide 46 cm y aprendió a caminar en simulaci
 - [Swarmbots](https://github.com/leonarpro68-cmd/swarmbots): varios robots que recogen basura y la separan por color, en ROS 2 y Gazebo. Es un proyecto de investigación de la PUCP y yo veo la parte de simulación.
 - [Pituca](https://leonarpro68-cmd.github.io/projects/pituca.html): un carrito con un brazo SO-101 al que le hablas y te hace caso.
 
+<a href="https://leonarpro68-cmd.github.io/projects/pituca.html"><img src="https://raw.githubusercontent.com/leonarpro68-cmd/leonarpro68-cmd.github.io/main/assets/img/projects/pituca-rover-iso.webp" alt="Modelo 3D de Pituca" width="420"></a>
+
+Así se ve Pituca completa, en 3D.
+
 ## Cosas que puedes usar
 
 - [carro-inventor-mcp](https://github.com/leonarpro68-cmd/carro-inventor-mcp), para que Claude modele en Autodesk Inventor.
