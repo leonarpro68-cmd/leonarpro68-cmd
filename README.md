@@ -5,7 +5,7 @@
   PUCP, Lima, Perú
 </p>
 
-<p align="center"><img src="img/escribiendo.svg" alt="hago robots que caminan, que te hacen caso y que recogen cosas"></p>
+<p align="center"><img src="img/texto-animado.svg" alt="hago robots que caminan, que te hacen caso y que recogen cosas"></p>
 
 <p align="center"><i>dibujo las piezas, las imprimo, armo la electrónica y programo el control</i></p>
 
