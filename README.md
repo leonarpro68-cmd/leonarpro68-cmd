@@ -1,29 +1,41 @@
-# Leonardo Iturriaga
+<h1 align="center">Hola, soy Leonardo Iturriaga</h1>
 
-Hola, soy Leonardo. Estudio Ingeniería Mecatrónica en la PUCP, en Lima, y hago robots. Me gusta hacerlos completos: dibujo las piezas en CAD, las imprimo en 3D, armo la electrónica y programo el control.
+<p align="center">
+  <b>Robótica · Mecatrónica · Diseño CAD · Impresión 3D</b><br>
+  PUCP, Lima, Perú
+</p>
 
-[![ChaskiBot caminando](https://raw.githubusercontent.com/leonarpro68-cmd/chaskibot/main/videos/chaskibot_robot_real.gif)](https://github.com/leonarpro68-cmd/chaskibot)
+<p align="center"><img src="img/escribiendo.svg" alt="hago robots que caminan, que te hacen caso y que recogen cosas"></p>
 
-Este es ChaskiBot. Tiene 12 servos, mide 46 cm y aprendió a caminar en simulación.
+<p align="center"><i>dibujo las piezas, las imprimo, armo la electrónica y programo el control</i></p>
 
-## En qué ando
+<p align="center">
+  <a href="https://leonarpro68-cmd.github.io"><img src="img/portafolio.svg" alt="Mi portafolio"></a>
+  <a href="https://leonarpro68-cmd.github.io/cv/"><img src="img/cv.svg" alt="Mi CV"></a>
+  <a href="mailto:leonarpro68@gmail.com"><img src="img/correo.svg" alt="Escríbeme"></a>
+</p>
 
-- [ChaskiBot](https://github.com/leonarpro68-cmd/chaskibot): mi bípedo. La política de marcha corre en una Raspberry Pi 5 dentro del robot.
-- [SismoBot](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica): lo hicimos en equipo para una hackathon. ChaskiBot busca víctimas mientras el piso tiembla, por ahora solo en simulación.
-- [Pentabot](https://github.com/leonarpro68-cmd/Pentabot): un robot de 5 patas, también en equipo. Sus servos no dicen en qué posición están, así que camina sin ese dato (en simulación; falta pasarlo al robot real).
-- [Swarmbots](https://github.com/leonarpro68-cmd/swarmbots): varios robots que recogen basura y la separan por color, en ROS 2 y Gazebo. Es un proyecto de investigación de la PUCP y yo veo la parte de simulación.
-- [Pituca](https://leonarpro68-cmd.github.io/projects/pituca.html): un carrito con un brazo SO-101 que ya está terminado. Le hablas y te hace caso: se mueve y coge objetos, midiendo la profundidad con varias fotos de la cámara de la pinza.
+- hice [**ChaskiBot**](https://github.com/leonarpro68-cmd/chaskibot), un bípedo de 46 cm y 12 servos que aprendió a caminar en simulación y ya camina de verdad
+- terminé [**Pituca**](https://leonarpro68-cmd.github.io/projects/pituca.html), un carrito con un brazo SO-101 que se mueve y coge objetos cuando se lo pides por voz
+- estoy en [**Pentabot**](https://github.com/leonarpro68-cmd/Pentabot), un robot de 5 patas que camina sin saber la posición de sus servos, por ahora en simulación (en equipo)
+- veo la simulación de [**Swarmbots**](https://github.com/leonarpro68-cmd/swarmbots), varios robots que recogen basura y la separan por color (investigación en la PUCP)
+- para una hackathon hicimos [**SismoBot**](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica): ChaskiBot busca víctimas mientras tiembla el piso, en simulación
+- también: Claude modelando en [Inventor](https://github.com/leonarpro68-cmd/carro-inventor-mcp) y en [FreeCAD](https://github.com/leonarpro68-cmd/carro-freecad-mcp), y [dos skills](https://github.com/leonarpro68-cmd/inti-skills) para cursos de ingeniería
 
-<a href="https://leonarpro68-cmd.github.io/projects/pituca.html"><img src="https://raw.githubusercontent.com/leonarpro68-cmd/leonarpro68-cmd.github.io/main/assets/img/projects/pituca-cusco.jpg" alt="Pituca en Cusco" width="420"></a>
+<p align="center">
+  <a href="https://github.com/leonarpro68-cmd/chaskibot"><img src="https://raw.githubusercontent.com/leonarpro68-cmd/chaskibot/main/videos/chaskibot_robot_real.gif" alt="ChaskiBot caminando" width="48%"></a>
+  <a href="https://leonarpro68-cmd.github.io/projects/pituca.html"><img src="img/pituca.jpg" alt="Pituca en Cusco" width="48%"></a>
+</p>
 
-Esta es Pituca, en Cusco.
-
-## Cosas que puedes usar
-
-- [carro-inventor-mcp](https://github.com/leonarpro68-cmd/carro-inventor-mcp), para que Claude modele en Autodesk Inventor.
-- [carro-freecad-mcp](https://github.com/leonarpro68-cmd/carro-freecad-mcp), lo mismo pero en FreeCAD, que es gratis.
-- [inti-skills](https://github.com/leonarpro68-cmd/inti-skills), dos skills de Claude para guías de estudio en LaTeX y figuras de control.
-
-Trabajo sobre todo con Python, ROS 2, MuJoCo, Gazebo, Inventor y Raspberry Pi.
-
-Hay más fotos y videos en [mi portafolio](https://leonarpro68-cmd.github.io). Si quieres escribirme: leonarpro68@gmail.com
+<p align="center">
+  <img src="img/ros2.svg" alt="ROS 2">
+  <img src="img/python.svg" alt="Python">
+  <img src="img/mujoco.svg" alt="MuJoCo">
+  <img src="img/gazebo.svg" alt="Gazebo">
+  <img src="img/raspberry.svg" alt="Raspberry Pi">
+  <img src="img/esp32.svg" alt="ESP32">
+  <img src="img/arduino.svg" alt="Arduino">
+  <img src="img/inventor.svg" alt="Inventor">
+  <img src="img/fusion.svg" alt="Fusion 360">
+  <img src="img/impresion3d.svg" alt="Impresión 3D">
+</p>
