@@ -16,7 +16,7 @@
 </p>
 
 - hice [**ChaskiBot**](https://github.com/leonarpro68-cmd/chaskibot), un bípedo de 46 cm y 12 servos que aprendió a caminar en simulación y ya camina de verdad
-- terminé [**Pituca**](https://leonarpro68-cmd.github.io/projects/pituca.html), un carrito con un brazo SO-101 que se mueve y coge objetos cuando se lo pides por voz
+- terminé [**Chaku**](https://leonarpro68-cmd.github.io/projects/chaku.html), un carrito con un brazo SO-101 que se mueve y coge objetos cuando se lo pides por voz
 - estoy en [**Pentabot**](https://github.com/leonarpro68-cmd/Pentabot), un robot de 5 patas que camina sin saber la posición de sus servos, por ahora en simulación (en equipo)
 - veo la simulación de [**Swarmbots**](https://github.com/leonarpro68-cmd/swarmbots), varios robots que recogen basura y la separan por color (investigación en la PUCP)
 - para una hackathon hicimos [**SismoBot**](https://github.com/leonarpro68-cmd/politica-rl-bipedos-vibracion-sismica): ChaskiBot busca víctimas mientras tiembla el piso, en simulación
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/leonarpro68-cmd/chaskibot"><img src="https://raw.githubusercontent.com/leonarpro68-cmd/chaskibot/main/videos/chaskibot_robot_real.gif" alt="ChaskiBot caminando" width="48%"></a>
-  <a href="https://leonarpro68-cmd.github.io/projects/pituca.html"><img src="img/pituca.jpg" alt="Pituca en Cusco" width="48%"></a>
+  <a href="https://leonarpro68-cmd.github.io/projects/chaku.html"><img src="img/chaku.jpg" alt="Chaku en Cusco" width="48%"></a>
 </p>
 
 <p align="center">
